@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Income Expense Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="head"><h1>💴 Income Expense Calculator</h1></div>
+
+    <div class="heads">
+        <h2>Total Income = <span id="totalIncome">0.00</span></h2>
+        <h2>Total Expense = <span id="totalExpense">0.00</span></h2>
+        <h2>Net Balance = <span id="netBalance">0.00</span></h2>
+    </div>
+    <form id="entryForm">
+        <input type="text" id="descriptionInput" placeholder="Description" required>
+        <input type="number" id="amountInput" placeholder="Amount" required>
+        <select id="typeInput">
+            <option value="Income">Income</option>
+            <option value="Expenses">Expenses</option>
+        </select>
+        <button type="submit">Add Entry</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <div>
+        <h1 class="filt">Filters</h1>
+        <div class="options">
+        <label><input type="radio" name="filter" value="all" checked onchange="renderEntries()">All</label>
+        <label><input type="radio" name="filter" value="income" onchange="renderEntries()">Income</label>
+        <label><input type="radio" name="filter" value="expenses" onchange="renderEntries()">Expenses</label>
+        </div>
+    </div>
+
+    <div>
+        <h1 class="ent">Entries</h1>
+        <div id="entries"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

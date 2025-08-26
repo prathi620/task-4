@@ -1,0 +1,38 @@
+.head {
+    display: flex;
+    justify-content: center;
+    font: bold;
+    color: blue;
+    background-color: grey;
+}
+.heads {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    color: red;
+    background-color: bisque;
+}
+#entryForm {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    background-color: aliceblue;
+}
+.options {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    background-color: aliceblue;
+}
+.filt {
+    display: flex;
+    justify-content: center;
+    color: blue;
+    background-color: grey;
+}
+.ent {
+    display: flex;
+    justify-content: center;   
+    color: red;
+    background-color: bisque;
+}
